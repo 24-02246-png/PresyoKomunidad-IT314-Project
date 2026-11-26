@@ -1,8 +1,8 @@
 # PresyoKomunidad: Web-Based Community Commodity Price Monitoring and Comparison System with Business Analytics and System Integration
 
 **Course:** IT 314 Web Systems and Technologies / System Integration and Architecture [edit]
-**Group:** [Group number and track]
-**Members:** [Name 1, Name 2, Name 3]
+**Group:** 7 , IT -3107
+**Members:** ESTIVA, LORENZ DANIELL C. , JAMES LANDER A. SALAZAR , JAMES CARL DELGADO
 
 ## Project Overview
 A full-stack web application built with **React, Node.js, Express.js and MySQL**, with JWT authentication, role-based access, and Chart.js analytics. It helps households in **Batangas City** compare approved prices of basic commodities across participating stores and public markets.
